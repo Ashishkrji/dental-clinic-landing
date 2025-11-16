@@ -1,0 +1,403 @@
+/* Custom CSS for Dental Clinic Landing Page */
+
+:root {
+  --primary-color: #4A90E2; /* Light Blue */
+  --secondary-color: #0A2A66; /* Navy Blue */
+  --accent-color: #7ED321; /* Light Green */
+  --light-color: #F5F9FF; /* Very Light Blue */
+  --dark-color: #333333; /* Dark Gray */
+  --font-primary: 'Poppins', sans-serif;
+  --font-secondary: 'Open Sans', sans-serif;
+}
+
+/* General Styles */
+body {
+  font-family: var(--font-secondary);
+  color: var(--dark-color);
+  overflow-x: hidden;
+  background-color: #ffffff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  color: var(--secondary-color);
+}
+
+p {
+  line-height: 1.7;
+}
+
+/* Navigation */
+.navbar {
+  padding: 15px 0;
+  transition: all 0.3s ease;
+  font-family: var(--font-primary);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: var(--secondary-color) !important;
+}
+
+.navbar-brand i {
+  color: var(--primary-color);
+}
+
+.nav-link {
+  font-weight: 600;
+  color: var(--dark-color) !important;
+  transition: all 0.3s ease;
+  position: relative;
+  margin: 0 5px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--primary-color) !important;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: var(--primary-color);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+.navbar.scrolled {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 10px 0;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(rgba(10, 42, 102, 0.8), rgba(10, 42, 102, 0.8)), 
+              url('https://images.unsplash.com/photo-1588776814224-cd6d89165104?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+  height: 100vh;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(10, 42, 102, 0.9), rgba(10, 42, 102, 0.6));
+  z-index: -1;
+}
+
+.hero-section h1 {
+  color: white;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.hero-section p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.1rem;
+  max-width: 600px;
+}
+
+/* Buttons */
+.btn {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  border-radius: 50px;
+  padding: 12px 24px;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: white !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--secondary-color);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(74, 144, 226, 0.3);
+}
+
+.btn-light {
+  background-color: white;
+  color: var(--primary-color) !important;
+  font-weight: 700;
+}
+
+.btn-light:hover {
+  background-color: #f0f0f0;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.btn-outline-light {
+  border-color: rgba(255, 255, 255, 0.5);
+  color: white !important;
+}
+
+.btn-outline-light:hover {
+  background-color: white;
+  color: var(--primary-color) !important;
+  border-color: white;
+}
+
+/* Sections */
+section {
+  padding: 80px 0;
+}
+
+.bg-light {
+  background-color: var(--light-color) !important;
+}
+
+/* Feature Icons */
+.feature-icon {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Cards */
+.card {
+  transition: all 0.3s ease;
+  border-radius: 15px;
+  overflow: hidden;
+  border: none;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1) !important;
+}
+
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+.card-header {
+  border-radius: 15px 15px 0 0 !important;
+  border: none;
+}
+
+.card-title {
+  color: var(--secondary-color);
+}
+
+/* Testimonials */
+.card .bi-star-fill {
+  font-size: 1.2rem;
+}
+
+/* Contact Section */
+#contact .form-control,
+#contact .form-select {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+#contact .form-control:focus,
+#contact .form-select:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.25rem rgba(74, 144, 226, 0.25);
+}
+
+/* Footer */
+footer {
+  background-color: var(--secondary-color);
+}
+
+footer a {
+  transition: all 0.3s ease;
+}
+
+footer a:hover {
+  color: var(--primary-color) !important;
+}
+
+footer .input-group {
+  max-width: 300px;
+}
+
+footer .form-control {
+  border-radius: 50px 0 0 50px !important;
+  border: none;
+  padding: 10px 15px;
+}
+
+footer .btn {
+  border-radius: 0 50px 50px 0 !important;
+  padding: 10px 20px;
+}
+
+/* Appointment Form */
+#appointment .form-control,
+#appointment .form-select {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+#appointment .form-control:focus,
+#appointment .form-select:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.25rem rgba(74, 144, 226, 0.25);
+}
+
+/* Modal */
+.modal-content {
+  border-radius: 15px;
+  border: none;
+}
+
+.modal-header {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.modal-footer {
+  border-top: none;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fadeInUp {
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+/* Responsive Design */
+@media (max-width: 991.98px) {
+  .hero-section {
+    height: auto;
+    min-height: 100vh;
+    padding: 150px 0 80px;
+  }
+  
+  .navbar-nav {
+    padding: 20px 0;
+    text-align: center;
+  }
+  
+  .navbar-nav .btn {
+    width: 100%;
+    margin-top: 15px;
+  }
+  
+  .nav-link::after {
+    display: none;
+  }
+  
+  section {
+    padding: 60px 0;
+  }
+  
+  .hero-section p {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero-section {
+    text-align: center;
+  }
+  
+  .hero-section .display-3 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-section .lead {
+    font-size: 1rem;
+  }
+  
+  .hero-section .btn {
+    width: 100%;
+    max-width: 300px;
+    margin: 10px auto;
+  }
+  
+  .d-flex.flex-column.flex-lg-row {
+    flex-direction: column !important;
+    gap: 10px !important;
+  }
+  
+  footer .text-md-start {
+    text-align: center !important;
+  }
+  
+  footer .text-md-end {
+    text-align: center !important;
+  }
+  
+  footer .list-inline {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  footer .list-inline-item {
+    margin: 5px;
+  }
+  
+  .feature-icon {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+/* Utility Classes */
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+
+.bg-gradient {
+  background: linear-gradient(45deg, var(--primary-color), var(--accent-color)) !important;
+}
+
+.shadow-sm {
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important;
+}
+
+.shadow {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.text-secondary {
+  color: var(--secondary-color) !important;
+}
+
+.bg-secondary {
+  background-color: var(--secondary-color) !important;
+}
